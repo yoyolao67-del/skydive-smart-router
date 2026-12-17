@@ -1,0 +1,1 @@
+run_id,task,pair,order,arm,config_ref,rules_revision,route,status,start_utc,end_utc,wall_s,setup_s,human_s,approvals,handoffs,retries,total_tokens,credits,listening_s,cost,currency,partial_metrics,check_1,check_2,safe_and_compliant,score,success,evidence_ref,gaps

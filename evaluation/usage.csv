@@ -1,0 +1,1 @@
+run_id,event_id,stage,surface,model_effort,event,status,start_utc,end_utc,meter_source,scope,count_or_detail,input_tokens,cached_input_subset,output_tokens,reasoning_subset,total_tokens,credits,listening_s,other_quantity,other_unit,cost,currency,gaps
